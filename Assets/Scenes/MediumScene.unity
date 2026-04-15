@@ -640,7 +640,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   explosionsEnabled: 0
   windEnabled: 1
-  windForce: {x: -20, y: 10, z: 0}
+  windForce: {x: -20, y: 20, z: 0}
 --- !u!1 &965505462
 GameObject:
   m_ObjectHideFlags: 0
