@@ -40,6 +40,12 @@ public class Projectile : MonoBehaviour
     {
         if(rigid.isKinematic || !awake) return;
 
+        // Apply wind force if enabled
+        if(LevelSettings.S != null && LevelSettings.S.windEnabled)
+        {
+            rigid.AddForce(LevelSettings.S.windForce);
+        }
+
         Vector3 deltaV3 = transform.position - prevPos;
         deltas.Add(deltaV3.magnitude);
         prevPos = transform.position;
@@ -62,7 +68,7 @@ public class Projectile : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
-        if(!hasExploded)
+        if(!hasExploded && LevelSettings.S != null && LevelSettings.S.explosionsEnabled)
         {
             hasExploded = true;
             Explode();
