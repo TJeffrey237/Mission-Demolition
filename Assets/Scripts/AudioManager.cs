@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -24,12 +22,10 @@ public class AudioManager : MonoBehaviour
         S = this;
         DontDestroyOnLoad(gameObject);
         
-        // Create audio source
         backgroundMusic = gameObject.AddComponent<AudioSource>();
         backgroundMusic.loop = true;
         backgroundMusic.volume = 0.5f;
         
-        // Listen for scene loads
         SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
