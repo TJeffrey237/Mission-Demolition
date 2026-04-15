@@ -17,11 +17,11 @@ MonoBehaviour:
     overrideState: 1
     value: 1
   shutterAngle:
-    overrideState: 0
+    overrideState: 1
     value: 270
   sampleCount:
-    overrideState: 0
-    value: 10
+    overrideState: 1
+    value: 8
 --- !u!114 &-5339544622186811753
 MonoBehaviour:
   m_ObjectHideFlags: 3
