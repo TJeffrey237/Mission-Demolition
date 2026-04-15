@@ -638,6 +638,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9094a2bf4b63fef4dbb7b9375bd0d233, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  currentDifficulty: 1
   explosionsEnabled: 0
   windEnabled: 1
   windForce: {x: -20, y: 20, z: 0}
@@ -904,6 +905,53 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 100, y: -10, z: 0}
   m_LocalScale: {x: 400, y: 1, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1290241182
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1290241184}
+  - component: {fileID: 1290241183}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1290241183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290241182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 456dd9483b22ff54e8126f11c023af0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicEasy: {fileID: 8300000, guid: bb2d4567286aea6488021ead4bf84ee2, type: 3}
+  musicMedium: {fileID: 8300000, guid: 2e8b3b9a49a63d1498adb00cb4d8216d, type: 3}
+  musicHard: {fileID: 8300000, guid: 602aeee0f48c5b24d827104f299f2f3e, type: 3}
+--- !u!4 &1290241184
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290241182}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 24.681778, y: -1.1991524, z: -2.0244312}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1251,3 +1299,4 @@ SceneRoots:
   - {fileID: 1662565441}
   - {fileID: 644246953}
   - {fileID: 1849199190}
+  - {fileID: 1290241184}

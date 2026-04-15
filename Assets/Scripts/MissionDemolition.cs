@@ -79,6 +79,7 @@ public class MissionDemolition : MonoBehaviour
         }
         StartLevel();
     }
+
     static public void SHOT_FIRED()
     {
         S.shotsTaken++;

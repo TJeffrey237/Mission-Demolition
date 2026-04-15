@@ -5,6 +5,10 @@ using UnityEngine;
 public class LevelSettings : MonoBehaviour
 {
     static public LevelSettings S;
+    public enum GameDifficulty { Easy, Medium, Hard }
+
+    [Header("AudioControls")]
+    public GameDifficulty currentDifficulty;
 
     [Header("Explosion Settings")]
     public bool explosionsEnabled = true;
@@ -16,6 +20,12 @@ public class LevelSettings : MonoBehaviour
     void Awake()
     {
         S = this;
+        
+        // Play background music based on difficulty
+        if(AudioManager.S != null)
+        {
+            AudioManager.S.PlayBackgroundMusic(currentDifficulty.ToString().ToLower());
+        }
     }
 
     void OnDestroy()
