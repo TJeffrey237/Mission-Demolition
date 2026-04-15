@@ -3,8 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class FollowCam : MonoBehaviour
-{
-        public enum eView{
+{   
+    public enum eView{
         none,
         slingshot,
         castle,
@@ -12,10 +12,12 @@ public class FollowCam : MonoBehaviour
     }
     static public FollowCam S;
     static public GameObject POI;
+
     [Header("Inscribed")]
     public float easing = 0.05f;
     public Vector2 minXY = Vector2.zero;
     public GameObject viewBothGO;
+    
     [Header("Dynamic")]
     public float camZ;
     public eView nextView = eView.slingshot;
